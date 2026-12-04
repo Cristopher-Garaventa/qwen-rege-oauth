@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cristopher-garaventa.github.io/qwen-rege-oauth/qwen-chat-client.json",
+  "client_name": "Qwen Chat - Ecoistituto ReGe",
+  "redirect_uris": [
+    "http://127.0.0.1:41417/oauth/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "mcp:read"
+}
